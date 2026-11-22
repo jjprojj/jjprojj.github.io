@@ -1,1 +1,26 @@
-[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"com.cheonggibaekgi.duel","sha256_cert_fingerprints":["7A:CC:79:B4:F6:E8:72:A7:B2:FC:1E:B1:29:72:0C:19:A7:74:DD:7A:F9:42:6E:EC:ED:01:8F:64:77:CC:09:AB"]}}]
+[
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.cheonggibaekgi.duel",
+   "sha256_cert_fingerprints": [
+    "7A:CC:79:B4:F6:E8:72:A7:B2:FC:1E:B1:29:72:0C:19:A7:74:DD:7A:F9:42:6E:EC:ED:01:8F:64:77:CC:09:AB"
+   ]
+  }
+ },
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.cheonggibaekgi.hero",
+   "sha256_cert_fingerprints": [
+    "F1:0A:05:FE:06:93:6D:3A:44:16:C6:80:FE:D8:77:F2:4D:C5:A9:D3:ED:63:97:5E:F2:30:6B:A3:4F:28:34:8A"
+   ]
+  }
+ }
+]
